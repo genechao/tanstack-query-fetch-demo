@@ -2,7 +2,9 @@
 
 This is a simple demo of `fetch()` using TanStack Query in React (v19) and Tailwind CSS (v4). It shows how `useQuery()` can simplify fetch state management, handling loading, error, and fetched data states.
 
-# Getting Started
+Live Demo: [https://genechao.github.io/tanstack-query-fetch-demo/](https://genechao.github.io/tanstack-query-fetch-demo/)
+
+## Getting Started
 
 1. Install the dependencies:
 
@@ -18,7 +20,7 @@ This is a simple demo of `fetch()` using TanStack Query in React (v19) and Tailw
 
 3. Open [http://localhost:5173](http://localhost:5173)
 
-# Project Structure
+## Project Structure
 
-`src/App.tsx`: Main application component.
-`src/index.css`: Global styles, including Tailwind CSS imports and base styles.
+- `src/App.tsx`: Main application component.
+- `src/index.css`: Global styles, including Tailwind CSS imports and base styles.
